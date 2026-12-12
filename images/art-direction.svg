@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+<rect width="400" height="500" fill="#111110"/>
+<rect x="60" y="80" width="280" height="340" fill="#0c3553"/>
+<circle cx="200" cy="230" r="58" fill="#fbf6ee"/>
+<rect x="60" y="300" width="280" height="120" fill="#111110" opacity=".55"/>
+<g stroke="#fbf6ee" stroke-width="1">
+<line x1="40" y1="80" x2="52" y2="80"/><line x1="60" y1="60" x2="60" y2="72"/>
+<line x1="348" y1="80" x2="360" y2="80"/><line x1="340" y1="60" x2="340" y2="72"/>
+<line x1="40" y1="420" x2="52" y2="420"/><line x1="60" y1="428" x2="60" y2="440"/>
+<line x1="348" y1="420" x2="360" y2="420"/><line x1="340" y1="428" x2="340" y2="440"/></g>
+<text x="20" y="34" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#fbf6ee">SHOT 04 / TAKE 2</text>
+<text x="20" y="482" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#fbf6ee">PLACEHOLDER — ART DIRECTION</text>
+</svg>

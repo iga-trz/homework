@@ -1,0 +1,198 @@
+/* =========================================================
+   Iga Trzcinska — one-page business card
+   Red field, ivory type, everything small and centred.
+   ========================================================= */
+
+:root {
+  /* ===== COLOURS — change these three lines to try different looks =====
+     --bg   = background colour
+     --text = all text, the logo and the "Services" list
+     --glow = the soft light that follows the cursor (last number = strength)
+
+     Ready-made sets (copy one set's values into the three lines below):
+       Grey + lime       --bg: #a6b1b1;  --text: #141414;  --glow: rgba(214, 245, 60, .65);
+       Grey + orange     --bg: #a6b1b1;  --text: #141414;  --glow: rgba(255, 80, 30, .45);
+       Grey + blue       --bg: #a6b1b1;  --text: #141414;  --glow: rgba(40, 60, 235, .35);
+       Grey + white      --bg: #a6b1b1;  --text: #141414;  --glow: rgba(255, 255, 255, .55);
+       Tomato + pink     --bg: #e03a21;  --text: #fbf6ee;  --glow: rgba(255, 70, 160, .40);
+       Tomato + warm     --bg: #e03a21;  --text: #fbf6ee;  --glow: rgba(255, 186, 140, .22);
+       Signal red        --bg: #f2361b;  --text: #fff8ee;  --glow: rgba(255, 190, 150, .22);
+       Ultramarine       --bg: #1f2fd0;  --text: #fbf6ee;  --glow: rgba(130, 150, 255, .30);
+       Acid lime         --bg: #d8f04a;  --text: #141414;  --glow: rgba(255, 255, 255, .45);
+  */
+  --bg: #A6B1B1;
+  --text: #141414;
+  --glow: rgba(214, 245, 60, .65);   /* acid lime light */
+
+  --ocean: #0c3553;   /* deep ocean blue — text selection only */
+  --ink: #111110;     /* black — cursor only */
+  --pad: clamp(16px, 1.5vw, 28px);
+  --size: clamp(10px, 0.8vw, 14px);   /* the one text size */
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+h1, p, ul { margin: 0; padding: 0; font: inherit; }
+ul { list-style: none; }
+svg { display: block; }
+
+body {
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: var(--pad);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: var(--size);
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-align: center;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+::selection { background: var(--ocean); color: var(--text); }
+
+/* Top: clock in the left corner, logo centred, date in the right corner */
+.top { position: relative; display: flex; justify-content: center; align-items: center; }
+.clock, .date {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-variant-numeric: tabular-nums;
+}
+.clock { left: 0; }
+.date { right: 0; }
+.logo svg { width: clamp(120px, 10.8vw, 210px); height: auto; }
+
+/* Middle: intro, then services, centred as one block */
+.middle { display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.services { margin-top: 2.25em; }
+
+/* ---------- Service hover images ---------- */
+
+/* Services rest at 60%, fade to 40% while another is hovered, and the hovered one is 100%.
+   The "Services" label stays bright. Phones (no hover) keep everything at 100%. */
+@media (hover: hover) and (pointer: fine) {
+  .services [data-img] { opacity: .6; transition: opacity .25s; }
+  .services.is-hovering [data-img] { opacity: .4; }
+  .services.is-hovering [data-img].is-active { opacity: 1; }
+
+  /* Contact: same idea — the line you point at stays bright, the other fades */
+  .contact li { transition: opacity .25s; }
+  .contact:hover li { opacity: .4; }
+  .contact li:hover { opacity: 1; }
+}
+
+.preview {
+  position: fixed;
+  top: 0; left: 0;
+  z-index: 5;
+  display: block;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .2s;
+  object-fit: cover;
+  width: clamp(130px, 11vw, 200px);
+  aspect-ratio: 4 / 5;
+}
+.preview.is-on { opacity: 1; }
+
+
+/* ---------- Loading screen ----------
+   A small 000 → 100 counter in the centre; everything else waits, then fades in. */
+.top, .middle, .bottom { position: relative; z-index: 1; }
+.middle, .bottom, .clock, .date, .logo { transition: opacity .8s ease; }
+.is-loading .middle,
+.is-loading .bottom,
+.is-loading .clock,
+.is-loading .date,
+.is-loading .logo { opacity: 0; pointer-events: none; }   /* hidden text can't be hovered or clicked */
+
+.loader-count {
+  position: fixed;
+  inset: 0;
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  font-variant-numeric: tabular-nums;
+  transition: opacity .4s ease;
+}
+.loader-count.is-done { opacity: 0; }
+
+/* ---------- Cursor light ----------
+   A soft, warmer glow on the red that follows the mouse. */
+.glow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .6s ease;
+  background: radial-gradient(circle clamp(220px, 22vw, 380px) at var(--gx, 50%) var(--gy, 50%),
+              var(--glow), transparent 70%);
+}
+.glow.is-on { opacity: 1; }
+
+/* ---------- Crosshair: guide lines through the cursor with an X / Y readout ---------- */
+.cross-x, .cross-y, .cross-label { position: fixed; top: 0; left: 0; z-index: 4; pointer-events: none; display: none; }
+.cross-x { width: 100vw; height: 1px; background: rgba(20, 20, 20, .28); }
+.cross-y { width: 1px; height: 100vh; background: rgba(20, 20, 20, .28); }
+.cross-label { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.has-mouse .cross-x,
+.has-mouse .cross-y,
+.has-mouse .cross-label { display: block; }
+
+
+/* ---------- Paper grain ----------
+   A very fine noise texture laid over the red, like printed card stock.
+   Raise or lower "opacity" to make it stronger or softer. */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: .32;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Custom cursor: a small black dot that becomes a ring over links */
+.cursor {
+  position: fixed;
+  top: 0; left: 0;
+  width: 8px; height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 1px solid transparent;
+  pointer-events: none;
+  z-index: 10;
+  opacity: 0;
+  transition: width .25s, height .25s, margin .25s, background-color .25s, border-color .25s, opacity .25s;
+}
+.cursor.is-on { opacity: 1; }
+.cursor.is-link {
+  width: 30px; height: 30px;
+  margin: -15px 0 0 -15px;
+  background: transparent;
+  border-color: var(--ink);
+}
+@media (hover: hover) and (pointer: fine) {
+  html, a { cursor: none; }
+}
+@media (hover: none), (pointer: coarse) {
+  .cursor { display: none; }
+}
+
+/* Phones: clock and date sit in a row above the logo so nothing touches */
+@media (max-width: 480px) {
+  .top { flex-wrap: wrap; justify-content: space-between; row-gap: 1.2em; }
+  .clock, .date { position: static; transform: none; }
+  .logo { order: 2; width: 100%; display: flex; justify-content: center; }
+}

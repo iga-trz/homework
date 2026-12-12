@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+<rect width="400" height="500" fill="#0c3553"/>
+<circle cx="200" cy="220" r="110" fill="none" stroke="#fbf6ee" stroke-width=".75" opacity=".6"/>
+<line x1="40" y1="220" x2="360" y2="220" stroke="#fbf6ee" stroke-width=".75" opacity=".6"/>
+<line x1="200" y1="60" x2="200" y2="380" stroke="#fbf6ee" stroke-width=".75" opacity=".6"/>
+<rect x="90" y="110" width="220" height="220" fill="none" stroke="#fbf6ee" stroke-width=".75" opacity=".6"/>
+<text x="200" y="262" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="120" letter-spacing="-4" fill="#fbf6ee">it</text>
+<text x="20" y="34" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#fbf6ee">MARK / CONSTRUCTION</text>
+<text x="20" y="482" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#fbf6ee">PLACEHOLDER — VISUAL IDENTITY</text>
+</svg>

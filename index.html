@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Graphic designer exploring the intersection of design and AI.">
+  <link rel="stylesheet" href="css/style.css?v=20">
+  <!-- Start the 000 → 100 loading screen before anything is drawn.
+       It plays on every load (click to skip) and is skipped for "reduce motion". -->
+  <script>
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.documentElement.classList.add("is-loading");
+    }
+  </script>
+  <title>Iga Trzcinska — Graphic Designer</title>
+</head>
+<body>
+  <header class="top">
+    <p class="clock" aria-label="Current time in Warsaw"><span data-clock>00:00:00</span> WAW</p>
+    <p class="date" aria-label="Today's date in Warsaw" data-date>00.00.0000</p>
+
+    <!-- LOGO: from "iga trzcinska.svg", cropped to the lettering.
+         Its colour follows the text colour (fill="currentColor"). -->
+    <h1 class="logo">
+      <svg viewBox="52.47 144.89 200.24 14.09" role="img" aria-label="Iga Trzcinska">
+        <path fill="currentColor" d="M242.16,155.53h6.11l1.35,3.05h3.09l-5.99-13.27h-2.98l-5.99,13.27h3.09l1.33-3.05ZM242.92,153.58l2.29-5.52,2.33,5.52h-4.63ZM226.64,151.29v-5.97h-2.94v13.27h2.94v-4.31l1.95-1.76,5.04,6.07,3.6-.02-6.68-7.68,6.32-5.58h-3.66l-6.58,5.97ZM208.31,154.32v.06c0,1.37.38,3,2.31,3.89,1.08.49,2.48.68,4.63.68,1.5,0,3.05-.11,4.19-.8.91-.55,1.8-1.59,1.8-3.45,0-.85-.19-1.9-1.25-2.71-.87-.66-2.16-.93-3.39-1.14l-1.5-.25c-1.21-.21-1.95-.3-2.6-.57-.42-.17-1.02-.46-1.02-1.25,0-.34.11-.97,1.01-1.4.61-.3,1.33-.38,1.99-.38.78,0,1.65.08,2.26.4.83.44,1.01,1.04,1.02,1.56h2.99c0-.78-.15-2.24-1.88-3.2-.3-.17-1.56-.83-4.32-.83-1.33,0-2.94.15-4.23.95-1.25.78-1.8,1.84-1.8,3.2,0,1.04.36,1.75.89,2.22.8.72,2.2,1.01,4.12,1.35l1.71.3c1.04.19,1.67.34,2.14.61.59.32.85.76.85,1.33,0,.46-.17,1.1-.99,1.52-.63.32-1.63.4-2.35.4-.8,0-1.88-.13-2.52-.51-.89-.53-1.01-1.31-1.01-1.88v-.08h-3.05ZM205.84,145.31h-2.94v9.61l-7.36-9.61h-2.94v13.27h2.94v-9.61l7.38,9.61h2.92v-13.27ZM186.44,158.59h2.94v-13.27h-2.94v13.27ZM181.07,154.04c-.09.99-.59,1.61-1.04,1.97-.82.64-1.84.74-2.69.74-1.01,0-2.24-.13-3.22-1.1-.76-.76-1.27-2.01-1.27-3.68,0-1.86.64-2.96,1.23-3.59,1.01-1.06,2.24-1.21,3.3-1.21.82,0,1.73.09,2.48.61.83.57,1.04,1.27,1.1,1.84h3.03c-.06-.8-.28-2.28-1.88-3.43-1.46-1.06-3.47-1.25-4.91-1.25-1.71,0-3.94.28-5.61,1.99-.78.8-1.88,2.37-1.88,5.08,0,2.96,1.27,4.55,1.91,5.2,1.67,1.63,3.75,1.78,5.52,1.78s3.93-.11,5.52-1.72c.64-.64,1.33-1.69,1.44-3.22h-3.03ZM156.81,145.31v2.27h8.02l-8.63,8.82v2.18h12.54v-2.27h-9.05l8.86-9.12v-1.88h-11.74ZM141.87,158.59h2.94v-5.25h3.64c.55,0,1.48.04,2.03.49.61.49.65,1.19.68,1.82l.06,1.23c.04.68.15,1.18.51,1.71h3.13c-.53-.72-.49-1.18-.55-1.88l-.11-1.67c-.04-.66-.08-1.35-.68-1.95-.4-.42-1.02-.68-1.53-.78v-.06c.62-.13,1.27-.46,1.74-.93.72-.72.89-1.54.89-2.37,0-.78-.15-1.84-1.06-2.62-1.1-.95-2.98-1.02-4.15-1.02h-7.53v13.27ZM144.81,147.4h3.89c.61,0,1.54-.04,2.18.38.34.21.78.64.78,1.52s-.49,1.37-.83,1.57c-.42.25-1.22.42-1.88.42h-4.14v-3.89ZM132.31,147.59v11h2.94v-11h4.76v-2.27h-12.48v2.27h4.78ZM78.28,155.53h6.11l1.35,3.05h3.09l-5.99-13.27h-2.98l-5.99,13.27h3.09l1.33-3.05ZM79.04,153.58l2.29-5.52,2.33,5.52h-4.63ZM65.97,151.57v1.86h3.64c-.09,1.1-.63,1.84-1.04,2.26-.93.89-2.09,1.04-3.09,1.04s-2.26-.13-3.24-1.16c-.3-.3-1.23-1.41-1.23-3.64,0-1.61.51-2.88,1.25-3.64.99-.99,2.28-1.16,3.38-1.16.47,0,1.77.06,2.54.55.42.27.99.83,1.1,1.82h3.05c-.04-.99-.36-2.37-1.93-3.43-.47-.32-1.95-1.18-4.99-1.18-1.73,0-3.79.28-5.42,1.78-1.04.95-2.1,2.6-2.1,5.35,0,2.31.74,4.04,1.71,5.08,1.54,1.65,3.62,1.86,5.33,1.86,1.88,0,2.88-.28,3.53-.63.76-.4,1.44-1.12,1.88-1.82h.08v2.07h2.14v-7.02h-6.56ZM52.47,158.59h2.94v-13.27h-2.94v13.27Z"/>
+      </svg>
+    </h1>
+  </header>
+
+  <main class="middle">
+    <p class="intro">Graphic designer exploring<br>the intersection of design and AI.</p>
+
+    <!-- SERVICES: hover a service to show its image (data-img).
+         Swap an image by putting your file in "images" and changing data-img. -->
+    <ul class="services">
+      <li>Services</li>
+      <li data-img="images/ux-ui.svg">UX UI design</li>
+      <li data-img="images/visual-identity.svg">Visual identity</li>
+      <li data-img="images/editorial-design.svg">Editorial design</li>
+      <li data-img="images/art-direction.svg">Art direction</li>
+      <li data-img="images/print.svg">Print</li>
+    </ul>
+  </main>
+
+  <footer class="bottom">
+    <ul class="contact">
+      <li><a href="mailto:iga121356@gmail.com">iga121356@gmail.com</a></li>
+      <!-- LINKEDIN profile -->
+      <li><a href="https://www.linkedin.com/in/iga-trzcinska-a81007236/" target="_blank" rel="noopener">Iga Trzcinska (LinkedIn)</a></li>
+    </ul>
+  </footer>
+
+  <!-- The hover image that follows the cursor over the services -->
+  <img class="preview" alt="" aria-hidden="true">
+
+  <!-- Crosshair guides that follow the cursor -->
+  <div class="cross-x" aria-hidden="true"></div>
+  <div class="cross-y" aria-hidden="true"></div>
+  <p class="cross-label" aria-hidden="true"></p>
+
+  <div class="glow" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <script src="js/main.js?v=20"></script>
+</body>
+</html>

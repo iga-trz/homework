@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+<rect width="400" height="500" fill="#fbf6ee"/>
+<rect x="120" y="60" width="160" height="320" rx="18" fill="none" stroke="#0c3553" stroke-width="2"/>
+<rect x="134" y="84" width="132" height="10" fill="#0c3553"/>
+<rect x="134" y="108" width="132" height="96" fill="none" stroke="#0c3553" stroke-width="1.5"/>
+<line x1="134" y1="108" x2="266" y2="204" stroke="#0c3553" stroke-width="1"/>
+<line x1="266" y1="108" x2="134" y2="204" stroke="#0c3553" stroke-width="1"/>
+<rect x="134" y="220" width="110" height="6" fill="#0c3553"/>
+<rect x="134" y="234" width="90" height="6" fill="#0c3553" opacity=".5"/>
+<rect x="134" y="246" width="100" height="6" fill="#0c3553" opacity=".5"/>
+<rect x="134" y="320" width="132" height="30" rx="15" fill="#0c3553"/>
+<text x="200" y="339" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#fbf6ee">CONTINUE</text>
+<circle cx="300" cy="300" r="9" fill="none" stroke="#0c3553" stroke-width="1.5"/>
+<line x1="286" y1="300" x2="314" y2="300" stroke="#0c3553"/><line x1="300" y1="286" x2="300" y2="314" stroke="#0c3553"/>
+<text x="20" y="482" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#0c3553">PLACEHOLDER — UX UI DESIGN</text>
+</svg>

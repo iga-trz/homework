@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+<rect width="400" height="500" fill="#fbf6ee"/>
+<text x="30" y="58" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#111110">ISSUE 01</text>
+<text x="370" y="58" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#111110">SPRING</text>
+<text x="28" y="140" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="74" letter-spacing="-3" fill="#111110">Quiet</text>
+<text x="28" y="206" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="74" letter-spacing="-3" fill="#111110">Forms</text>
+<rect x="250" y="88" width="120" height="150" fill="#0c3553"/>
+<line x1="30" y1="270" x2="370" y2="270" stroke="#111110" stroke-width=".75"/>
+<rect x="30" y="300" width="110" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="309" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="318" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="327" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="336" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="345" width="110" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="354" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="363" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="372" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="381" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="390" width="110" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="399" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="408" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="417" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="426" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="30" y="435" width="110" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="300" width="110" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="309" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="318" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="327" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="336" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="345" width="110" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="354" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="363" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="372" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="381" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="390" width="110" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="399" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="408" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="417" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="426" width="155" height="3" fill="#111110" opacity=".55"/>
+<rect x="215" y="435" width="110" height="3" fill="#111110" opacity=".55"/>
+<text x="20" y="482" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9" letter-spacing="1" fill="#111110">PLACEHOLDER — EDITORIAL DESIGN</text>
+</svg>
