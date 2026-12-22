@@ -88,7 +88,10 @@ section + section { margin-top: 62px; }
 h2 { font-weight: 700; margin-bottom: 12.5px; }
 h2 span { margin: 0 4.8px; }
 
-.book { width: 367px; max-width: 100vw; height: auto; }
+/* The book image has about 28px of empty space around the pages */
+.book { width: 367px; max-width: 100vw; height: auto; margin-top: -28px; }
+.project { margin-top: 34px; }
+.project .more { margin-top: 12.5px; font-size: 9.4px; font-weight: 700; }
 
 /* ---------- Hover: links and the inactive page turn red (mouse only) ---------- */
 .links a, .switch button { transition: color .2s ease; }
@@ -101,18 +104,22 @@ h2 span { margin: 0 4.8px; }
 .links span { margin: 0 8px; }
 
 /* ---------- Loading screen ----------
-   000 → 100 in the centre; everything else waits, then fades in. */
-.top, .page, .bottom { transition: opacity .8s ease; }
-.is-loading .top, .is-loading .page, .is-loading .bottom { opacity: 0; pointer-events: none; }
-.loader-count {
+   The logo starts big in the centre, photos pop up over it and disappear,
+   then the logo glides to its corner while everything else fades in. */
+.top > :not(.logo), .page, .bottom { transition: opacity .8s ease; }
+.is-loading .top > :not(.logo), .is-loading .page, .is-loading .bottom { opacity: 0; }
+.is-loading .top, .is-loading .page, .is-loading .bottom { pointer-events: none; }
+.logo { transform-origin: 0 0; }
+.is-loading .logo { opacity: 0; }
+.is-loading .logo.is-big { opacity: 1; transition: opacity .3s ease; }
+.loader-photo {
   position: fixed;
-  inset: 0;
-  display: grid;
-  place-items: center;
+  object-fit: cover;          /* any photo shape works: it is cropped to fit */
   pointer-events: none;
-  transition: opacity .4s ease;
+  visibility: hidden;
+  z-index: 2;
 }
-.loader-count.is-done { opacity: 0; }
+.loader-photo.is-shown { visibility: visible; }
 
 /* ---------- Cursor: a small black dot (mouse only, not on touch screens) ---------- */
 .cursor {
@@ -137,4 +144,8 @@ h2 span { margin: 0 4.8px; }
   .role { left: 0; top: 22px; }
   .date { left: auto; right: 0; top: 22px; transform: none; }
   .clock { left: auto; right: 0; top: 0; transform: none; }
+}
+@media (max-width: 480px) {
+  .project { padding: 0 var(--pad); text-wrap: balance; }
+  .project br { display: none; }
 }
